@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: CC-BY-SA-3.0
+[Daemon]
+Theme=nemo
+ShowDelay=0
+DeviceTimeout=8
